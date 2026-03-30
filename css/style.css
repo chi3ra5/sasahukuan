@@ -1,0 +1,589 @@
+.header_wrap{
+  position: relative;
+  width: 100%;
+  height: 100px;
+  display: grid;
+  grid-template-columns: 1fr 70% 1fr;
+  padding: 20px;
+  background-color: #014E4A;
+  align-items: center;
+}
+.header_logo{
+  max-height: 50px;
+}
+
+/* ヘッダーメニューリスト */
+.header_menu{
+  display: flex;
+  width: 100%;
+  font-size: 1.5em;
+  color: #C5A059;
+  align-items: center;
+  justify-content: space-around;
+}
+
+@media screen and (max-width:700px) {
+  .header_wrap{
+    display: block;
+    width: 100%;
+    height: 150px;
+    align-items: center;
+  }
+  .header_menu{
+    padding-top: 20px;
+    font-size: 1rem;
+  }
+}
+
+/* 共通セクション */
+.section_title{
+  padding: 30px;
+  padding-top: 80px;
+  font-size: 2rem;
+  color: #C5A059;
+  text-align: center;
+}
+.section_title::after{
+  content: "";
+  display: block;
+  width: 220px;
+  height: 4px;
+  background-color: #D04A79;
+  border-radius: 4px;
+  margin: 0 auto;
+}
+
+h2::before{
+  content: "";
+  display: inline-block;
+  background-image: url(../img/笹-15度.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 60px;
+  height: 60px;
+  margin: 10px 20px 0 ;
+  vertical-align: middle;
+}
+h2::after{
+  content: "";
+  display: inline-block;
+  background-image: url(../img/笹15度.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 60px;
+  height: 60px;
+  margin: 10px 20px 0 ;
+  vertical-align: middle;
+}
+@media screen and (max-width:900px){
+  h2::before{
+  content: "";
+  display: inline-block;
+  background-image: url(../img/笹-15度.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 40px;
+  height: 40px;
+  margin: 10px 5px 0 ;
+  vertical-align: middle;
+}
+  h2::after{
+  content: "";
+  display: inline-block;
+  background-image: url(../img/笹15度.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 40px;
+  height: 40px;
+  margin: 10px 5px 0 ;
+  vertical-align: middle;
+}
+}
+
+
+/* 装飾デコレーション */
+.deco-topLeft{
+  width: 75px;
+  height: 75px;
+  position: absolute;
+  top: 25px;
+  left: 25px;
+}
+.deco-topRight{
+  width: 75px;
+  height: 75px;
+  position: absolute;
+  top: 25px;
+  right: 25px;
+}
+.deco-BottomRight{
+  width: 75px;
+  height: 75px;
+  position: absolute;
+  bottom: 25px;
+  right: 25px;
+}
+.deco-BottomLeft{
+  width: 75px;
+  height: 75px;
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+}
+
+/* メインビジュアル */
+.main_visual{
+  width: 100%;
+  /* background-color: cadetblue; */
+}
+.visual_image{
+  width: 100%;
+  object-fit: cover;
+  
+}
+
+/* 楽福庵について */
+.about{
+  background-color: #014E4A;
+  position: relative;
+}
+.about_title{
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 2rem;
+  text-align: center;
+  padding: 5px;
+  margin-top: 50px;
+  color: #C5A059;
+  position: absolute;
+}
+.about_title::after{
+  content: "";
+  display: block;
+  width: 450px;
+  height: 4px;
+  background-color: #D04A79;
+  border-radius: 4px;
+}
+.panda{
+  width: 15%;
+  position: absolute;
+  top: 65%;
+  right: 10%;
+}
+.about_wrap{
+  position: relative;
+}
+.PC_bamboo { 
+  display: block; 
+}
+.SP_bamboo{ 
+  display: none;
+}
+.aboutText{
+  font-size: 2rem;
+  color: #C5A059;
+}
+.abText_1{
+  position: absolute;
+  top: 25%;
+  left: 25%;
+}
+.abText_2{
+  position: absolute;
+  top:32%;
+  left: 35%;
+}
+.abText_3{
+  position: absolute;
+  top:39%;
+  left: 40%;
+}
+.abText_4{
+  position: absolute;
+  top:50%;
+  left: 35%;
+  font-size: 1.5rem;
+}
+.abText_5{
+  position: absolute;
+  top:65%;
+  left: 40%;
+  font-size: 1.5rem;
+}
+@media screen and (max-width:900px){
+.PC_bamboo { 
+  display: none !important; 
+}
+.SP_bamboo{ 
+  display: block !important;
+}
+.panda{
+  width: 30%;
+  position: absolute;
+  top: 75%;
+  right: 10%;
+}
+.about_title{
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 2rem;
+  margin-top: 0;
+  /* margin-bottom: 25px; */
+  text-align: center;
+  color: #C5A059;
+  position: relative;
+
+}
+.about_title::after{
+  content: "";
+  display: block;
+  width: 80%;
+  height: 4px;
+  background-color: #D04A79;
+  border-radius: 4px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.aboutText{
+  font-size: 1rem;
+  color: #C5A059;
+}
+.abText_1{
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+}
+.abText_2{
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+}
+.abText_3{
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+}
+.abText_4{
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.8rem;
+}
+.abText_5{
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.8rem;
+}
+br{
+  display: none;
+}
+}
+
+
+/* 商品一覧 */
+.item{
+  width: 100%;
+  background-color: #ddd;
+  position: relative;
+  padding-bottom: 80px;
+}
+
+
+.menu_list{
+  width: 100%;
+  padding: 100px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 30px;
+  list-style: none;
+}
+.menu_card{
+  width: 450px;
+}
+.menu_list{
+  padding: 100px;
+  gap: 30px;
+  padding: 30px;
+  justify-content: space-around;
+  list-style: none;
+}
+.menu_img{
+  border-radius: 10%;
+  border: 5px solid #014E4A;
+}
+
+
+.item_name{
+  padding: 10px;
+  font-size: 2.5rem;
+  text-align: center;
+  color: #C5A059;
+}
+.item_name::after{
+  content: "";
+  display: block;
+  width: 100%;
+  height: 4px;
+  background-color: #D04A79;
+  border-radius: 4px;
+  margin: 10px auto 0;
+}
+.price{
+  padding: 15px;
+  font-size: 2rem;
+  text-align: end;
+  color: #014E4A;
+}
+
+@media screen and (max-width:700px) {
+  .menu_card{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding: 20px;
+  }
+}
+
+/* 店舗案内 */
+.shop{
+  width: 100%;
+  background-color: #014E4A;
+}
+.shop_img{
+  width: 50%;
+  height: 250px;
+  border-radius: 25px;
+  background-color: cadetblue;
+  text-align: center;
+  margin: 0 auto;
+}
+.shop_name{
+  font-size: 2rem;
+  padding: 50px;
+  text-align: center;
+  color: #D04A79;
+}
+.shop_text{
+  color: #C5A059;
+  font-size: 1.5rem;
+  padding-bottom: 50px;
+}
+
+dl{
+  display: flex;
+  flex-wrap: wrap;
+  width: 600px;
+  margin: 0 auto;
+}
+dt{
+  width: 30%;
+  padding-bottom: 30px;
+  text-align: end;
+  padding: 20px;
+}
+dd{
+  width: 70%;
+  padding-bottom: 30px;
+  padding: 20px
+}
+
+@media screen and (max-width:700px) {
+  .shop_name{
+    font-size: 1.5rem;
+  }
+  .shop_text{
+    width: 100%;
+    /* display: grid;
+    grid-template-columns: 1fr; */
+    /* gap: 50px; */
+    /* padding: 5px; */
+    font-size: 1rem;
+  }
+  .shop_img{
+    width: 80%;
+  }
+  dl{
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  margin: 0 auto;
+  }
+
+}
+
+/* お問合せ */
+.contact{
+  background: #ddd;
+  padding-bottom: 100px;
+  position: relative;
+}
+.contact_text{
+  text-align: center;
+  color: #014E4A;
+  padding: 20px;
+}
+.namber{
+  margin-top: 20px;
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.furigana{
+  font-size: 12px;
+}
+.tel_icon{
+  width: 30px;
+  height: 30px;
+}
+.contact_button{
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+.button{
+  color: #C5A059;
+  font-size: 21px;
+  background-color: #014E4A;
+  padding: 1em 4em;
+  border-radius: 8px;
+}
+
+ /* ハンバーガーメニューのボタン */
+.hamburger{
+  width: 50px;
+  height: 50px;
+  background-color: #C5A059;
+  position: fixed;
+  top: 25px;
+  right: 25px;
+}
+ .hamburger_bar {
+  display: block;
+  width: 70%;
+  height: 2px;
+  position: absolute;
+  background: #fff;
+ }
+.hamburger_bar:nth-child(1) {
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.hamburger_bar:nth-child(2) {
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.hamburger_bar:nth-child(3) {
+  top: 70%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* ハンバーガーメニューのリスト */
+.hamburger-menu{
+  list-style: none;
+  display: none;
+  width: 300px;
+  height:625px;
+  background-color: #C5A059;
+  position: absolute;
+  top:50px;
+  right: 0;
+  line-height: 5;
+  text-align: center;
+  text-decoration: underline;
+  color: #014E4A;
+  font-size: 1.5rem;
+  border: 2px solid rgb(4, 116, 116);
+  border-radius: 50px 0px 50px;
+}
+.active{
+  display: block;
+}
+@media screen and (max-width:700px) {
+  /* .hamburger{
+  width: 50px;
+  height: 50px;
+  background-color: #C5A059;
+  position: fixed;
+  top: 25px;
+  right: 25px;
+} */
+}
+
+/* フッター */
+.footer{
+  background-color: #014E4A;
+  display: grid;
+  grid-template-columns: 1fr 50px 250px;
+  padding: 25px;
+}
+.footer_shop_wrap{
+  width: 100%;
+}
+.footer_shop{
+  color: #C5A059;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.footer_logo{
+  width: 150px;
+}
+.copyright{
+  display: block;
+  color: #C5A059;
+  margin-top: 10px;
+}
+.navi_deco{
+  content: "";
+  display: inline-block;
+  width: 4px;
+  height: 100px;
+  background-color: #D04A79;
+  border-radius: 4px;
+  margin: 0 auto;
+}
+.footer_navi{
+  color: #D04A79;
+}
+@media screen and (max-width:700px) {
+  .footer{
+    background-color: #014E4A;
+    display: block;
+    padding: 25px;
+  }
+  .footer_shop_wrap{
+    display: block;
+    width: 100%;
+  }
+  .navi_deco{
+    content: "";
+    display: inline-block;
+    width: 100%;
+    height: 4px;
+    background-color: #D04A79;
+    border-radius: 4px;
+    margin: 0 auto;
+}
+
+}

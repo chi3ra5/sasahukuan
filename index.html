@@ -104,7 +104,7 @@
       </ul>
 
     </section>
-
+<!-- 店舗 -->
     <section id="shop" class="shop">
       <div class="section_title">
         <h2>店舗</h2>
@@ -126,6 +126,7 @@
       </div>
     </section>
 
+<!-- お問合せページ -->
     <section id="contact" class="contact">
       <div>
         <img src="./img/装飾1.png" alt="" class="deco-topLeft">
@@ -144,13 +145,33 @@
         </a>
         <p class="furigana">//  「おこ-しやす-ささふく」で覚えてね♪  \\</p>
       </div>
-      <div class="contact_button">
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdwlH5pfFLwtcBTbE6uQY9ZLguvtUPVVJIFDjV1Bv2Nvblsxw/viewform?usp=publish-editor" class="button">
+      <div class="contact_button" id="contact-button">
+      <!-- <a href="https://docs.google.com/forms/d/e/1FAIpQLSdwlH5pfFLwtcBTbE6uQY9ZLguvtUPVVJIFDjV1Bv2Nvblsxw/viewform?usp=publish-editor" class="button"> -->
         お問合せフォームはこちら
       </a>
       </div>
+
+<!-- フォーム -->
+      <form action="#" method="post" class="form_box" id="form-box">
+        <div class="form_item">
+          <label for="Customer_information">お名前</label>
+          <input type="text" name="name" id="Customer_information" placeholder="山田太郎">
+          <label for="Customer_information">ふりがな</label>
+          <input type="text" name="name" id="Customer information" placeholder="やまだたろう">
+          <label for="Customer_information">メールアドレス</label>
+          <input type="text" name="mail" id="Customer information" placeholder="Email">
+          <label for="Customer_information">電話番号</label>
+          <input type="tel" name="phone" id="Customer information" placeholder="00-0000-0000">
+          <label for="order">申し込み内容</label>        
+          <textarea name="comment" id="order" cols="30" rows="15" placeholder="注文内容"></textarea>
+          <button type="submit">送信する</button>
+        </div>
+      </form>
+
     </section>
   </main>
+
+<!-- ハンバーガーメニュー -->
   <nav class="hamburger" id="hamburger">
       <span class="hamburger_bar"></span>
       <span class="hamburger_bar"></span>
@@ -163,6 +184,9 @@
       <li class="li-text"><a href="#contact">お問合せ</a></li>
     </ul>
   </nav>
+
+<!-- フッター -->
+
   <footer id="footer" class="footer">
     <div class="footer_shop_wrap">
       <div class="footer_shop">

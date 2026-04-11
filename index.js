@@ -32,3 +32,13 @@ Panda.addEventListener('mouseover',function(){
 Panda.addEventListener('mouseleave',function(){
     Panda.src="./img/楽福庵パンダ.png";
 })
+
+
+// 問い合わせ要素を取得
+const Inquiry = document.getElementById('contact-button');
+const formBox = document.getElementById('form-box');
+
+// 問い合わせのボタンを押すとフォームがでてくる
+Inquiry.addEventListener('click',()=>{
+    formBox.classList.toggle('active')
+});
